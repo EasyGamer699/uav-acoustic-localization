@@ -19,9 +19,13 @@ Small unmanned aerial vehicles (UAVs / drones) are often difficult to detect wit
 
 **Research Question:**
 
-> _"To what extent can the 2D position of a drone be accurately determined using a star-wired system of three custom-designed microphone array PCBs via Time Difference of Arrival (TDOA) measurements, and which physical and signal-processing factors limit localization accuracy?"_
+> _"To what extent can a drone's 2D position be accurately determined using one or more custom-designed microphone-array PCBs via Time Difference of Arrival (TDOA) measurements, and what physical and signal-processing factors limit localization accuracy?"_
 
 _(This project was inspired by a lecture from [Prof. Dr.-Ing. Götz Caspar Kappen](https://www.fh-muenster.de/de/eti/ueber-uns/personen/kappen/) from the Department of Electrical Engineering and Computer Science on acoustic localization at the FH Münster University of Applied Sciences Open Day.)_
+
+## Conflict of Interest & Funding
+
+The author declares no conflicts of interest. This project was developed independently as part of a high school research thesis (Facharbeit) without commercial sponsorship or external funding.
 
 ## License
 
