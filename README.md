@@ -1,16 +1,17 @@
-![Status](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)
-![Software License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-![Hardware License](https://img.shields.io/badge/Hardware%20License-CERN--OHL--P%20v2-orange?style=for-the-badge)
-![Docs License](https://img.shields.io/badge/Docs%20License-CC%20BY%204.0-lightgrey?style=for-the-badge)
+<div align="center">
 
-![KiCad](https://img.shields.io/badge/ECAD-KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/MCAD-Fusion%20360-FF6B00?style=flat-square&logo=autodesk&logoColor=white)
-![Python](https://img.shields.io/badge/Signal%20Processing-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LaTeX](https://img.shields.io/badge/Paper-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+# Acoustic Localization of Drones in 2D Space
 
-# Acoustic Localization of Drones in Two-Dimensional Space
+**Wired Multi-Channel Microphone Array System for TDOA Triangulation**
 
-**Design, Implementation, and Evaluation of a Wired Multi-Channel Microphone Array System for TDOA Triangulation**
+![Status](https://img.shields.io/badge/In_Development-00a6ff?style=for-the-badge)
+\
+![KiCad](https://img.shields.io/badge/KiCad-000000?style=for-the-badge&logo=kicad&logoColor=white)
+![Autodesk](https://img.shields.io/badge/Autodesk-000000?style=for-the-badge&logo=autodesk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-000000?style=for-the-badge&logo=latex&logoColor=white)
+
+</div>
 
 ## Motivation & Research Question
 
