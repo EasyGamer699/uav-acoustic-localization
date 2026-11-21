@@ -4,6 +4,15 @@
 
 **Wired Multi-Channel Microphone Array System for TDOA Triangulation**
 
+<p align="center">
+  Author: Aaron Stodt 
+  <a href="https://orcid.org/0009-0000-6179-093X">
+    <img src="https://img.shields.io/badge/ORCID-0009--0000--6179--093X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" align="center" />
+  </a>
+</p>
+
+<br>
+
 ![Status](https://img.shields.io/badge/In_Development-00a6ff?style=for-the-badge)
 \
 ![KiCad](https://img.shields.io/badge/KiCad-000000?style=for-the-badge&logo=kicad&logoColor=white)
@@ -25,7 +34,7 @@ _(This project was inspired by a lecture from [Prof. Dr.-Ing. Götz Caspar Kappe
 
 ## Current Development
 
-This project is curently in development.
+This project is currently in development.
 
 #### 1. Concept & Fundamentals
 
@@ -58,6 +67,10 @@ This project is curently in development.
 - [ ] Analyze measurement data & generate plots
 - [ ] Complete written research paper
 - [ ] Clean up GitHub repo
+
+## Compliance
+
+This study is an educational proof-of-concept examining acoustic propagation and digital signal processing. Field testing is strictly limited to controlled environments following the EU Open Category UAV regulations.
 
 ## Conflict of Interest & Funding
 

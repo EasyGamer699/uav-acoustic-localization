@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this hardware design, software, or research paper, please cite it as below."
+authors:
+  - family-names: "Stodt"
+    given-names: "Aaron"
+    orcid: "https://orcid.org/0009-0000-6179-093X"
+title: "Acoustic Localization of Drones in 2D Space: Wired Multi-Channel Microphone Array System for TDOA Triangulation"
+version: 0.1.0
+date-released: 2026-11-21
+url: "https://github.com/EasyGamer699/uav-acoustic-localization"
