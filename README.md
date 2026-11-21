@@ -1,5 +1,7 @@
 <div align="center">
 
+![Status](https://img.shields.io/badge/In_Development-00a6ff?style=for-the-badge)
+
 # Acoustic Localization of Drones in 2D Space
 
 **Wired Multi-Channel Microphone Array System for TDOA Triangulation**
@@ -7,15 +9,6 @@
 Author: Aaron Stodt
 <br>
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6179--093X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6179-093X)
-
-<br>
-
-![Status](https://img.shields.io/badge/In_Development-00a6ff?style=for-the-badge)
-\
-![KiCad](https://img.shields.io/badge/KiCad-000000?style=for-the-badge&logo=kicad&logoColor=white)
-![Autodesk](https://img.shields.io/badge/Autodesk-000000?style=for-the-badge&logo=autodesk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-000000?style=for-the-badge&logo=latex&logoColor=white)
 
 </div>
 
