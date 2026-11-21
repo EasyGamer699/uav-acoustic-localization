@@ -4,12 +4,9 @@
 
 **Wired Multi-Channel Microphone Array System for TDOA Triangulation**
 
-<p align="center">
-  Author: Aaron Stodt 
-  <a href="https://orcid.org/0009-0000-6179-093X">
-    <img src="https://img.shields.io/badge/ORCID-0009--0000--6179--093X-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" align="center" />
-  </a>
-</p>
+Author: Aaron Stodt
+<br>
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6179--093X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6179-093X)
 
 <br>
 
