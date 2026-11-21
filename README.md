@@ -23,6 +23,42 @@ Small unmanned aerial vehicles (UAVs / drones) are often difficult to detect wit
 
 _(This project was inspired by a lecture from [Prof. Dr.-Ing. Götz Caspar Kappen](https://www.fh-muenster.de/de/eti/ueber-uns/personen/kappen/) from the Department of Electrical Engineering and Computer Science on acoustic localization at the FH Münster University of Applied Sciences Open Day.)_
 
+## Current Development
+
+This project is curently in development.
+
+#### 1. Concept & Fundamentals
+
+- [ ] Research: TDOA, GCC-PHAT & 2D triangulation
+- [ ] Define system architecture
+- [ ] Finalize components & the BOM
+
+#### 2. Hardware (KiCad & Manufacturing)
+
+- [ ] Design Array PCB
+- [ ] Design Mainboard PCB
+- [ ] Order PCBs
+- [ ] Solder THT or big components & verify voltages
+
+#### 3. Firmware & Signal Processing
+
+- [ ] Teensy 4.1 Firmware (C++)
+- [ ] Python Pipeline
+- [ ] Bench test with reference tones for calibration
+
+#### 4. Field Tests & Evaluation
+
+- [ ] Setup with 3 tripods & CAT cabling
+- [ ] Test Series 1: Stationary/moving reference sound source (speaker)
+- [ ] Test Series 2: Field test with a real drone
+- [ ] Evaluate localization accuracy & interference factors (wind, echoes)
+
+#### 5. Wrap-up & Documentation
+
+- [ ] Analyze measurement data & generate plots
+- [ ] Complete written research paper
+- [ ] Clean up GitHub repo
+
 ## Conflict of Interest & Funding
 
 The author declares no conflicts of interest. This project was developed independently as part of a high school research thesis (Facharbeit) without commercial sponsorship or external funding.
