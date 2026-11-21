@@ -1,7 +1,5 @@
 <div align="center">
 
-![Status](https://img.shields.io/badge/In_Development-00a6ff?style=for-the-badge)
-
 # Acoustic Localization of Drones in 2D Space
 
 **Wired Multi-Channel Microphone Array System for TDOA Triangulation**
