@@ -31,7 +31,7 @@ This project is currently in development.
 
 #### 2. Hardware (KiCad & Manufacturing)
 
-- [ ] Design Array PCB
+- [x] Design Array PCB
 - [ ] Design Mainboard PCB
 - [ ] Order PCBs
 - [ ] Solder THT or big components & verify voltages
