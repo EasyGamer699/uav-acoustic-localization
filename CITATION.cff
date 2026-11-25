@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: Acoustic Localization of Drones in 2D Space
 message: >-
   If you use this hardware design, software, or research paper, please cite it as below.
-type: software
+type: hardware
 authors:
   - given-names: Aaron
     family-names: Stodt
