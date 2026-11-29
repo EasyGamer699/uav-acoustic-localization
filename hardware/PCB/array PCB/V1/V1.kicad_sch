@@ -9,6 +9,7 @@
 		(date "2026-11-25")
 		(rev "1.0")
 		(company "Aaron Stodt")
+		(comment 1 "Licensed under: CERN-OHL-P-2.0")
 	)
 	(lib_symbols
 		(symbol "Connector:RJ45_Shielded"
