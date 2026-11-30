@@ -96,3 +96,6 @@ $RECYCLE.BIN/
 # Linux
 *~
 .directory
+
+# Während der entwicklung des Papers, paper nicht realeasen.
+/docs/paper/
