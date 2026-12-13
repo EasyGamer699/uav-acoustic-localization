@@ -20,9 +20,9 @@ This project is currently in development.
 
 #### 1. Concept & Fundamentals
 
-- [ ] Research: TDOA, GCC-PHAT & 2D triangulation
-- [ ] Define system architecture
-- [ ] Finalize components & the BOM
+- [x] Research: TDOA, GCC-PHAT & 2D triangulation
+- [x] Define system architecture
+- [x] Finalize components & the BOM
 
 #### 2. Hardware (KiCad & Manufacturing)
 
