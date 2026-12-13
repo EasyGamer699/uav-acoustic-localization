@@ -2094,7 +2094,7 @@
 	)
 	(symbol
 		(lib_id "teensy:Teensy4.1")
-		(at 83.82 114.3 0)
+		(at 96.52 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2105,7 +2105,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5bde41e-29ae-4190-ac1e-ed11682ca878")
 		(property "Reference" "U1"
-			(at 83.82 48.26 0)
+			(at 96.52 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2115,7 +2115,7 @@
 			)
 		)
 		(property "Value" "Teensy4.1"
-			(at 83.82 50.8 0)
+			(at 96.52 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2124,8 +2124,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 73.66 104.14 0)
+		(property "Footprint" "Teensy4.1:Teensy41"
+			(at 86.36 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2136,7 +2136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 104.14 0)
+			(at 86.36 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2147,7 +2147,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 114.3 0)
+			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
