@@ -76,7 +76,28 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|105290000|23000000|4cc35d84-3859-4370-bd68-561985c48b73|c8f9d33c-29ee-4108-bf41-9942714329df",
+          "needs to be this small"
+        ],
+        [
+          "clearance|182000000|154410000|55cac7dc-c8d6-418d-89e0-77f3f4b83731|bdbb625d-b04f-4061-842b-2a05b3a2600f",
+          "needs to be this small"
+        ],
+        [
+          "clearance|26100000|154990000|10d27484-8ce6-42b2-972f-32ab9f114449|14a9832c-e434-4e73-8dc7-59bc0b6f850c",
+          "needs to be this small"
+        ],
+        [
+          "clearance|92900000|143355000|73b1ee49-0feb-46f4-a5c2-4d7675b4d51e|b7ac7141-8f25-45c3-9b33-514e6ba4d828",
+          "needs to be this small"
+        ],
+        [
+          "copper_edge_clearance|104027927|111925127|f4711f3b-d105-4e0f-98cd-e953217b646a|938ccb94-593c-43cc-b92a-999418aa7fda",
+          "needs to be like this"
+        ]
+      ],
       "meta": {
         "version": 2
       },
