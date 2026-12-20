@@ -1,20 +1,41 @@
+
 cff-version: 1.2.0
-title: Acoustic Localization of Drones in 2D Space
+title: "Acoustic Localization of UAVs in 2D Space"
+
 message: >-
-  If you use this hardware design, software, or research paper, please cite it as below.
+  If you use this project, including its hardware designs,
+  software, documentation, or research results, please cite
+  it using the metadata provided below.
+
 type: software
+
 authors:
   - given-names: Aaron
     family-names: Stodt
     email: aaron.stodt@gmx.de
     affiliation: Franz-Stock-Gymnasium Arnsberg
     orcid: "https://orcid.org/0009-0000-6179-093X"
+
 repository-code: "https://github.com/EasyGamer699/uav-acoustic-localization"
+
 abstract: >-
-  Wired Multi-Channel Microphone Array System for TDOA
-  Triangulation
+  This project investigates the acoustic localization of
+  Unmanned Aerial Vehicles (UAVs) in a two-dimensional space.
+  It focuses on the design, implementation, and validation
+  of a distributed, wired, multi-channel microphone array
+  system for passive airspace monitoring. The project combines
+  hardware development, signal processing, and acoustic
+  localization methods to investigate the feasibility of
+  determining UAV positions based on acoustic measurements.
+
 keywords:
-  - drone position determination
+  - acoustic localization
+  - unmanned aerial vehicles
+  - UAV detection
+  - microphone array
+  - time difference of arrival
   - TDOA
-  - signal-processing
-license: MIT
+  - signal processing
+  - passive airspace monitoring
+  - hardware development
+  - open science
