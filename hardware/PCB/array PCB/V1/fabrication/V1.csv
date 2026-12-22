@@ -1,0 +1,5 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1, C2, C3, C4";"C_0201_0603Metric";4;"100 nF 50V";;;
+2;"J1";"RJ45_Amphenol_RJHSE5380";1;"RJ45_Shielded";;;
+3;"MK1, MK2, MK3";"MIC_ICS-40720";3;"ICS-40720";;;
+4;"R1";"R_1206_3216Metric";1;"1 MΩ";;;
